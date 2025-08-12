@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="C:/Users/mrunaln/OneDrive - AMDOCS/Desktop/personal documnets/Automation testing docs and learning/ATB_APIAutoamtion/src/main/java/com/mrunal/RestAssured_HTTPMethods/POST/Restful_Booker_CreteBooking.java">
+        <classes>
+            <class name="com.mrunal.RestAssured_HTTPMethods.POST.Restful_Booker_CreteBooking">
+                <methods>
+                    <include name="create_booking"/>
+                </methods></class></classes></test>
+    <test verbose="2" preserve-order="true" name="C:/Users/mrunaln/OneDrive - AMDOCS/Desktop/personal documnets/Automation testing docs and learning/ATB_APIAutoamtion/src/main/java/com/mrunal/RestAssured_HTTPMethods/POST/Restful_Booker_GetAuth.java">
+        <classes>
+            <class name="com.mrunal.RestAssured_HTTPMethods.POST.Restful_Booker_GetAuth">
+                <methods>
+                    <include name="getAuth"/>
+                </methods></class></classes></test>
+<test verbose="2" preserve-order="true" name="C:/Users/mrunaln/OneDrive - AMDOCS/Desktop/personal documnets/Automation testing docs and learning/ATB_APIAutoamtion/src/main/java/com/mrunal/RestAssured_HTTPMethods/GET/GET_Restful_Booker_Booking_ByID.java">
+    <classes>
+        <class name="com.mrunal.RestAssured_HTTPMethods.GET.GET_Restful_Booker_Booking_ByID">
+            <methods>
+                <include name="get_restful_booker_booking_ByID"/>
+            </methods></class></classes></test>
+    <test verbose="2" preserve-order="true" name="C:/Users/mrunaln/OneDrive - AMDOCS/Desktop/personal documnets/Automation testing docs and learning/ATB_APIAutoamtion/src/main/java/com/mrunal/RestAssured_HTTPMethods/DELETE/Restful_Booker_DeleteEntry.java">
+        <classes>
+            <class name="com.mrunal.RestAssured_HTTPMethods.DELETE.Restful_Booker_DeleteEntry">
+                <methods>
+                    <include name="get_restful_booker_booking_ByID"/>
+                </methods></class></classes></test></suite>
