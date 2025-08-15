@@ -56,6 +56,7 @@ public class Manage_Payload_ByMAP {
             vr = response.then().log().all();
 
             String firstname = vr.extract().path("booking.firstname").toString();
+            System.out.println(firstname);
             //vr.statusCode(200);
             assertThat("firstname").isEqualTo("team");
 

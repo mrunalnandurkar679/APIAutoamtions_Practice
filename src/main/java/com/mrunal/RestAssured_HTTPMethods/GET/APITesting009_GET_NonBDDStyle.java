@@ -24,6 +24,7 @@ public class APITesting009_GET_NonBDDStyle {
         r = RestAssured.given();
         r.baseUri("https://api.zippopotam.us");
         r.basePath("\"/IN/\" + pincode");
+        r.mu
 
         response = r.when().log().all().get();
 
